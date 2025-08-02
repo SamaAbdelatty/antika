@@ -1,0 +1,36 @@
+.footer {
+    background-color: #f5f6fb !important;
+    padding: 15px;
+}
+
+.social-media {
+    .social-icons {
+        margin-bottom: 40px;
+        .social-icon {
+            margin-right: 8px;
+            i {
+                font-size: 25px;
+                width: 60px;
+                height: 60px;
+                border-radius: 50%;
+                background-color: #ffffff !important ;
+                color: #1e1e1e;
+                line-height: 60px;
+                text-align: center;
+                display: inline-block;
+            }
+        }
+       
+    }
+    img {
+        margin-bottom: 40px;
+    }
+    p {
+        color: #7e7e7e;
+        
+    }
+}
+
+
+//     margin-top: 10px;
+// }
